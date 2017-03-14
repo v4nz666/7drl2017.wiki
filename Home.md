@@ -29,7 +29,7 @@ Press "K" within the city view to set sail from the city's docks.
 
 ### Sailing
 #### Main Game View
-When you're at sea, you can set the heading of your ship with any of the A/D, Left/Right, or NumPad4/NumPad5 keys. Your heading is indicated in the upper-left corner of the info panel on the right of the main game view.
+When you're at sea, you can set the heading of your ship with any of the A/D, Left/Right, or NumPad4/NumPad6 keys. Your heading is indicated in the upper-left corner of the info panel on the right of the main game view.
 
 Using your anchor (Space Bar) is essential, and will stop your ship in place. Very useful for navigating tricky waterways, or waiting out a bout of particularly high winds.
 
